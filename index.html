@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WAISHUN — 資訊工程畢業生｜CCNA｜香港</title>
+  <meta name="description" content="WAISHUN 的個人網站：2025 年資訊工程畢業生、CCNA，做過演唱會及活動現場技術。現正尋找售前、技術支援及初階客戶經理的工作。">
+  <meta property="og:title" content="WAISHUN — 讀資訊工程，也做過演唱會後台。">
+  <meta property="og:description" content="資訊工程畢業生 · CCNA · 香港。做過現場技術，也做過 AI 畢業專題；現在想找一份可以穩定累積的工作。">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1f2a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f2a'/%3E%3Cpath d='M14 19l8 27 10-19 10 19 8-27' fill='none' stroke='%2322d3ee' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="WAISHUN 首頁">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-name">WAISHUN</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="主導覽">
+        <a href="#about">關於</a>
+        <a href="#experience">經歷</a>
+        <a href="#project">專題</a>
+        <a href="#lab">Side Projects</a>
+        <a href="#skills">技能</a>
+        <a class="nav-cta" href="#contact">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> INFORMATION ENGINEERING · CCNA · HK</p>
+          <h1>WAISHUN</h1>
+          <p class="hero-tagline">讀資訊工程，考了 CCNA，<br>也做過演唱會後台。</p>
+          <p class="hero-lead">我是 2025 年畢業的資訊工程學生，考了 CCNA；之後做過演唱會和活動的現場技術。現在想找一份可以穩定累積的工作，方向是售前、技術支援或初階客戶經理。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/WAISHUN_CV_中文.pdf" target="_blank" rel="noopener">查看履歷 PDF <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#contact">聯絡我</a>
+          </div>
+          <ul class="hero-facts" aria-label="重點資料">
+            <li><span aria-hidden="true">◈</span> CCNA 2025–2028</li>
+            <li><span aria-hidden="true">◈</span> 粵語／普通話母語</li>
+            <li><span aria-hidden="true">◈</span> 2025–2026 現場技術經驗</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="網絡節點示意圖">
+          <svg class="network-art" viewBox="0 0 520 460" role="img" aria-labelledby="netTitle netDesc">
+            <title id="netTitle">網絡節點示意圖</title>
+            <desc id="netDesc">由核心節點連接網絡、現場、生成式 AI 與人的抽象示意圖。</desc>
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#22d3ee" stop-opacity=".85"/>
+                <stop offset="1" stop-color="#5eead4" stop-opacity=".3"/>
+              </linearGradient>
+              <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+                <feGaussianBlur stdDeviation="8" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <g class="net-grid-lines" aria-hidden="true">
+              <path d="M0 90 H520 M0 190 H520 M0 290 H520 M0 390 H520"/>
+              <path d="M90 0 V460 M190 0 V460 M290 0 V460 M390 0 V460"/>
+            </g>
+            <g class="net-lines" aria-hidden="true">
+              <path d="M260 230 C 210 180, 150 140, 92 118"/>
+              <path d="M260 230 C 330 190, 390 170, 438 142"/>
+              <path d="M260 230 C 255 180, 262 130, 268 82"/>
+              <path d="M260 230 C 205 285, 155 315, 96 340"/>
+              <path d="M92 118 C 210 65, 330 75, 438 142"/>
+            </g>
+            <g class="net-nodes">
+              <g class="node node-main" filter="url(#softGlow)">
+                <circle cx="260" cy="230" r="48" class="node-ring"/>
+                <circle cx="260" cy="230" r="30" class="node-core"/>
+                <text x="260" y="235" text-anchor="middle" class="node-main-text">W</text>
+              </g>
+              <g class="node">
+                <circle cx="92" cy="118" r="10"/>
+                <text x="92" y="95" text-anchor="middle">CCNA</text>
+              </g>
+              <g class="node">
+                <circle cx="438" cy="142" r="10"/>
+                <text x="438" y="119" text-anchor="middle">FIELD</text>
+              </g>
+              <g class="node">
+                <circle cx="268" cy="82" r="10"/>
+                <text x="268" y="58" text-anchor="middle">AI</text>
+              </g>
+              <g class="node">
+                <circle cx="96" cy="340" r="10"/>
+                <text x="96" y="370" text-anchor="middle">PEOPLE</text>
+              </g>
+            </g>
+            <g class="net-pulses" aria-hidden="true">
+              <circle r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M260 230 C 210 180, 150 140, 92 118"/></circle>
+              <circle r="4"><animateMotion dur="5s" repeatCount="indefinite" path="M260 230 C 330 190, 390 170, 438 142"/></circle>
+              <circle r="4"><animateMotion dur="4.6s" repeatCount="indefinite" path="M260 230 C 255 180, 262 130, 268 82"/></circle>
+              <circle r="4"><animateMotion dur="5.4s" repeatCount="indefinite" path="M260 230 C 205 285, 155 315, 96 340"/></circle>
+            </g>
+          </svg>
+
+          <div class="hero-card">
+            <div class="hero-card-head">
+              <img src="assets/ccna.png" alt="Cisco Certified Network Associate (CCNA) 徽章" width="72" height="72">
+              <div>
+                <p class="mono small">STATUS</p>
+                <p class="hero-card-title">開放初階機會</p>
+              </div>
+            </div>
+            <p>售前顧問 · 技術支援 · Graduate Trainee</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats-strip reveal">
+        <div class="stat"><strong>CCNA</strong><span>2025 年 2 月取得，有效至 2028 年 2 月</span></div>
+        <div class="stat"><strong>8+</strong><span>團隊最少 8 人（按演出規模）</span></div>
+        <div class="stat"><strong>3–4 天</strong><span>每星期工作 3–4 天（2025–2026）</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">01 / 關於我</p>
+          <h2>由資訊工程，<br>走到演唱會後台。</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>我是 WAISHUN，2025 年 1 月畢業於國立彰化師範大學資訊工程學系。在學期間自學網絡知識，並於 2025 年 2 月考取 CCNA（Cisco Certified Network Associate）。</p>
+            <p>畢業後我跟演唱會和活動的製作團隊工作，負責燈光、音響、LED 和舞台搭建。每星期大約工作 3–4 天，團隊最少 8 個人，會按演出大小再加人；由裝台做到收尾。</p>
+            <p>我之前的經驗主要是現場技術和大學專題。每次演出都要和不同崗位的人合作、按圖施工、出問題時逐段排查，也要做到收尾。現在我想找售前、技術支援或初階客戶經理的職位，由基礎做起。</p>
+            <a class="text-link" href="#contact">有適合的機會，歡迎聯絡我 <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="about-cards">
+            <article class="fact-card reveal">
+              <p class="mono small">TECHNICAL BASE</p>
+              <h3>技術基礎</h3>
+              <p>資訊工程學士 · CCNA。熟悉 TCP/IP、路由與交換、VLAN、OSPF、NAT、ACL 和網絡安全基礎，也能閱讀技術文件與架構圖。</p>
+            </article>
+            <article class="fact-card reveal">
+              <p class="mono small">ON-SITE</p>
+              <h3>現場協作</h3>
+              <p>燈光、音響、LED 和舞台搭建。按設計圖裝配、接駁訊號鏈路、佈線、分配電力，以及在現場排錯；與最少 8 人團隊合作，做到收尾。</p>
+            </article>
+            <article class="fact-card reveal">
+              <p class="mono small">LANGUAGES</p>
+              <h3>語言</h3>
+              <p>粵語（母語）、普通話（母語）、英語（可閱讀技術文件，持續進修中）。</p>
+            </article>
+            <article class="fact-card reveal">
+              <p class="mono small">DIRECTION</p>
+              <h3>方向</h3>
+              <p>售前顧問（Pre-sales）· 技術支援（Technical Support）· 初階客戶經理 / Graduate Trainee。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">02 / 經歷</p>
+          <h2>在後台做現場技術，<br>也在學校做過 AI 專題。</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-date">2025 – 2026</div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">FREELANCE · LIVE PRODUCTION</p>
+              <h3>自由工作現場技術員 <span>Freelance Live Production Technician</span></h3>
+              <p class="timeline-summary">演唱會及活動製作 — 燈光、音響、LED、舞台搭建</p>
+              <ul class="bullet-list">
+                <li>與燈光、音響、LED 等不同團隊協調，按項目需求完成裝台、拆台及現場支援，確保按時交付。</li>
+                <li>按設計圖完成燈具裝配、訊號鏈路接駁、佈線與現場排錯，將設計要求落實為可運作系統。</li>
+                <li>處理現場電力分配與電源接駁，遵守安全負載要求，確保器材穩定運作。</li>
+                <li>每週約 3–4 天工作；按演出規模與至少 8 人團隊合作，跟進至項目完成為止。</li>
+              </ul>
+              <div class="chip-row" aria-label="相關技能">
+                <span>燈光</span><span>音響</span><span>LED</span><span>舞台搭建</span><span>訊號鏈路</span><span>現場排錯</span>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">2023</div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">GRADUATION PROJECT · AI × PUBLIC HEALTH</p>
+              <h3>畢業專題：長期咀嚼檳榔的生成式 AI 模擬</h3>
+              <p>用生成式 AI 做了一個模型，模擬人長期吃檳榔之後的樣貌變化，希望把很難想像的健康風險呈現出來。這個畢業專題和台灣的公共衛生單位合作。</p>
+              <a class="text-link" href="#project">查看專題細節 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">2025</div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">EDUCATION &amp; CERTIFICATION</p>
+              <h3>國立彰化師範大學 · 資訊工程學士</h3>
+              <p>2025 年 1 月畢業。2025 年 2 月取得 CCNA（Cisco Certified Network Associate），有效至 2028 年 2 月。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="project">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">03 / 畢業專題</p>
+          <h2>畢業專題：<br>用 AI 模擬長期吃檳榔後的樣貌。</h2>
+        </div>
+        <div class="project-showcase reveal">
+          <div class="project-main">
+            <p class="project-meta">GRADUATION PROJECT · 2023</p>
+            <h3>以生成式 AI 模擬長期咀嚼檳榔後的外貌變化</h3>
+            <p class="project-lead">這是我大學的畢業專題。我用生成式 AI 建立模型，模擬一個人長期吃檳榔之後的樣貌變化，讓抽象的健康風險變得較容易理解。</p>
+            <p>這只是一個學術原型，不是臨床診斷工具。專題與台灣的公共衛生單位合作，希望把生成式 AI 用在健康風險的溝通上。</p>
+            <div class="project-role">
+              <h4>專題重點</h4>
+              <ul class="bullet-list">
+                <li>用生成式 AI 模擬長期吃檳榔後的樣貌變化。</li>
+                <li>把長期健康風險變成較具體的畫面，用來做公共衛生溝通。</li>
+                <li>也去想這類生成內容可以用到什麼程度，以及有什麼限制。</li>
+              </ul>
+            </div>
+            <p class="small-note">註：本專題為學術原型，並非臨床診斷工具。</p>
+          </div>
+          <aside class="project-side" aria-label="專題資訊">
+            <div class="project-side-block"><span class="mono">YEAR</span><strong>2023</strong></div>
+            <div class="project-side-block"><span class="mono">TYPE</span><strong>畢業專題 · 生成式 AI</strong></div>
+            <div class="project-side-block"><span class="mono">DOMAIN</span><strong>公共衛生 × 風險溝通</strong></div>
+            <div class="project-side-block"><span class="mono">STATUS</span><strong>學術原型</strong></div>
+            <div class="project-side-tags"><span>Generative AI</span><span>Public Health</span><span>Model Design</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="lab">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">04 / SIDE PROJECTS</p>
+          <h2>用學過的東西，<br>做了幾個小工具。</h2>
+        </div>
+        <p class="section-intro reveal">以下是我準備求職時自己做的練習和小工具，主要用來展示我對網絡和現場流程的理解。歡迎試玩。</p>
+
+        <div class="lab-grid">
+          <article class="lab-card reveal" id="signalFlowCard">
+            <div class="lab-card-head">
+              <span class="lab-num">01</span>
+              <div><h3>演出訊號流程 Explorer</h3><p class="mono small">INTERACTIVE DIAGRAM</p></div>
+            </div>
+            <p>我把後台常見的訊號鏈路整理成一個可以點擊的流程圖，由控台、處理器到最後的器材，看看每一段大概做什麼。</p>
+            <div class="flow-tabs" role="tablist" aria-label="訊號流程類別">
+              <button class="flow-tab active" type="button" role="tab" aria-selected="true" data-flow="lighting">燈光</button>
+              <button class="flow-tab" type="button" role="tab" aria-selected="false" data-flow="audio">音響</button>
+              <button class="flow-tab" type="button" role="tab" aria-selected="false" data-flow="led">LED</button>
+              <button class="flow-tab" type="button" role="tab" aria-selected="false" data-flow="power">供電</button>
+            </div>
+            <div class="flow-visual" id="flowVisual" role="tabpanel" aria-live="polite"></div>
+            <p class="flow-note" id="flowNote"></p>
+          </article>
+
+          <article class="lab-card reveal" id="quizCard">
+            <div class="lab-card-head">
+              <span class="lab-num">02</span>
+              <div><h3>CCNA 排查小測驗</h3><p class="mono small">5 QUICK QUESTIONS</p></div>
+            </div>
+            <p>我用 5 條選擇題，檢查自己對 VLAN、OSPF、NAT、ACL 和基本排查的理解。</p>
+            <div class="quiz" id="quiz" aria-live="polite">
+              <div class="quiz-top"><span id="quizProgress">問題 1 / 5</span><span id="quizScore">得分 0</span></div>
+              <h4 id="quizQuestion">載入中…</h4>
+              <div class="quiz-options" id="quizOptions"></div>
+              <div class="quiz-feedback" id="quizFeedback" hidden></div>
+              <div class="quiz-actions">
+                <button class="btn btn-small btn-primary" id="quizNext" type="button" hidden>下一題</button>
+                <button class="btn btn-small btn-ghost" id="quizReset" type="button" hidden>再做一次</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="lab-card lab-card-third reveal">
+            <div class="lab-card-head">
+              <span class="lab-num">03</span>
+              <div><h3>小型辦公室網絡方案</h3><p class="mono small">IN PROGRESS</p></div>
+            </div>
+            <p>把 CCNA 學到的 VLAN、OSPF、NAT、ACL 應用到一個小型辦公室情境，整理成需求、拓撲、設備清單（BOM）及成本效益分析。</p>
+            <div class="mini-topology" aria-hidden="true">
+              <svg viewBox="0 0 320 120" role="presentation">
+                <path d="M40 60 H100 M100 60 V30 H170 M100 60 V90 H170 M170 30 H240 M170 90 H240" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="40" cy="60" r="10"/><circle cx="100" cy="60" r="8"/><circle cx="170" cy="30" r="8"/><circle cx="170" cy="90" r="8"/><circle cx="240" cy="30" r="8"/><circle cx="240" cy="90" r="8"/>
+                <text x="40" y="88" text-anchor="middle">WAN</text>
+                <text x="100" y="87" text-anchor="middle">Core</text>
+                <text x="170" y="16" text-anchor="middle">Access</text>
+                <text x="170" y="114" text-anchor="middle">Access</text>
+                <text x="240" y="16" text-anchor="middle">Users</text>
+                <text x="240" y="114" text-anchor="middle">Server</text>
+              </svg>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45" aria-label="方案進度"><span style="width:45%"></span></div>
+              <span class="small">需求與拓撲草稿整理中</span>
+            </div>
+            <p class="small-note">仍在整理中，做好之後會把完整方案放上來。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">05 / 技能</p>
+          <h2>我會的技能</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <p class="mono small">NETWORKING</p>
+            <h3>網絡基礎</h3>
+            <div class="chip-row">
+              <span>TCP/IP</span><span>路由與交換</span><span>VLAN</span><span>OSPF</span><span>NAT</span><span>ACL</span><span>EtherChannel</span><span>IP Services</span><span>Security Fundamentals</span><span>Automation &amp; Programmability</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <p class="mono small">ON-SITE</p>
+            <h3>現場技術</h3>
+            <div class="chip-row">
+              <span>燈光</span><span>音響</span><span>LED</span><span>舞台搭建</span><span>訊號鏈路</span><span>佈線</span><span>電力分配</span><span>安全負載</span><span>現場排錯</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <p class="mono small">AI / PROJECT</p>
+            <h3>生成式 AI 專題</h3>
+            <div class="chip-row">
+              <span>生成式 AI</span><span>模型設計</span><span>公共衛生應用</span><span>專題研究</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <p class="mono small">LANGUAGES</p>
+            <h3>語言</h3>
+            <ul class="language-list">
+              <li><strong>粵語</strong><span>母語</span></li>
+              <li><strong>普通話</strong><span>母語</span></li>
+              <li><strong>英語</strong><span>可閱讀技術文件；持續進修</span></li>
+            </ul>
+          </article>
+        </div>
+        <div class="currently reveal">
+          <span class="mono">CURRENTLY</span>
+          <p>我正在整理售前方案作品集（網絡設計、BOM、技術簡報），也有繼續進修英語。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-copy reveal">
+          <p class="kicker light">06 / 聯絡</p>
+          <h2>有合適的機會，<br>歡迎直接找我。</h2>
+          <p>如果你有初階售前、技術支援、網絡工程或 Graduate Trainee 的機會，歡迎 email 或打電話給我。也可以在這裡下載我的 PDF 履歷。</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:sunny35235925@gmail.com">sunny35235925@gmail.com</a>
+            <button class="btn btn-ghost" id="copyEmail" type="button">複製電郵</button>
+          </div>
+          <p class="small copy-status" id="copyStatus" aria-live="polite"></p>
+        </div>
+        <ul class="contact-list reveal">
+          <li><span class="mono">PHONE</span><a href="tel:+85291550998">+852 9155 0998</a></li>
+          <li><span class="mono">EMAIL</span><a href="mailto:sunny35235925@gmail.com">sunny35235925@gmail.com</a></li>
+          <li><span class="mono">CV</span><a href="assets/WAISHUN_CV_中文.pdf" target="_blank" rel="noopener">下載中文履歷（PDF）</a></li>
+          <li><span class="mono">CCNA</span><a href="https://www.credly.com/badges/620c2bb8-246a-43e6-871f-5d367727d350" target="_blank" rel="noopener noreferrer">Credly 驗證 ↗</a></li>
+          <li><span class="mono">LOCATION</span><span>香港</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year">2026</span> WAISHUN · 以 HTML、CSS、JavaScript 建立。</p>
+      <a href="#home" class="back-top">回到頂部 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

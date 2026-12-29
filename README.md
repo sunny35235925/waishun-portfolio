@@ -2,7 +2,7 @@
 
 **Live site:** https://sunny35235925.github.io/waishun-portfolio/
 
-一個純 HTML、CSS、JavaScript 的單頁個人作品集，介紹我的資訊工程背景、CCNA、工作經驗，以及 AI／資料相關專案。
+一個純 HTML、CSS、JavaScript 的單頁個人作品集，介紹我的資訊工程背景、CCNA、工作經驗，以及 AI／資料相關專案。視覺風格參考 Inspiro Lite：全螢幕深色主視覺、透明置頂導覽、右側滑出側欄、白色內容區、黑色作品集網格與深色頁尾。
 
 ## 內容
 
@@ -17,6 +17,7 @@
   - 小型辦公室網絡方案（整理中）
 - 技能：網絡基礎、現場技術、AI 專案實作、語言
 - 聯絡：電話、Email、履歷 PDF、Credly 驗證
+- 互動：右側選單、站內搜尋、作品類別篩選、專題詳情彈窗、訊號流程圖、CCNA 測驗、複製電郵
 
 ## 檔案結構
 
@@ -27,6 +28,7 @@ portfolio/
 ├── script.js
 ├── README.md
 └── assets/
+    ├── *.jpg                 # 主視覺、服務卡、專題與經歷配圖
     ├── ccna.png
     └── WAISHUN_CV_中文.pdf
 ```
@@ -51,12 +53,13 @@ https://sunny35235925.github.io/waishun-portfolio/
 
 ## 無障礙與相容性
 
-- 已加入 skip link、鍵盤操作的導覽選單與測驗、`aria` 屬性，並支援 `prefers-reduced-motion`。
+- 已加入 skip link、鍵盤操作的導覽選單與測驗、側欄焦點管理、`Esc` 關閉、`aria` 屬性，並支援 `prefers-reduced-motion`。
 - 響應式版面，支援桌面與手機。
-- 字體使用 Google Fonts 的 Noto Sans TC 與 IBM Plex Mono；未能連網時退回系統字體。
+- 字體使用 Google Fonts 的 Onest、Inter 與 Noto Sans TC；未能連網時退回系統字體。
 - 互動功能使用原生 JavaScript，沒有第三方框架或後端。
 
 ## 備註
 
 - 畢業專題為五人團隊作品；網站只描述個人在團隊中的實際負責部分（資料收集與前處理、訓練電腦選配與組裝、部分核心程式、手機應用原型）。
 - WISDM 專案為公開資料集上的個人練習；Notebook 內仍有一次訓練中斷的記錄，正式展示前會重新整理。
+- 網站配圖為風格示意用的庫存圖片（Unsplash／Inspiro Lite 示範素材），並非本人或實際活動照片。
